@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0c0d0f;
+  --surface: #15171b;
+  --surface-2: #1d2026;
+  --line: #2a2e36;
+  --foreground: #ecebe7;
+  --muted: #9a9ca3;
+  --accent: #f2a516;
+  --accent-ink: #1a1203;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* Dansk nummerplade: hvid plade, rød kant, blå EU-strimmel */
+.plate {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  border: 3px solid #c8102e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.plate-eu {
+  background: #003399;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0.35rem 0.55rem;
+  letter-spacing: 0.05em;
+}
+.plate input {
+  color: #111;
+  font-family: var(--font-geist-mono), monospace;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: transparent;
+  outline: none;
+  width: 100%;
+}
+.plate input::placeholder {
+  color: #b9b9b9;
+}
+.plate:focus-within {
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 45%, transparent);
+}

@@ -1,0 +1,3612 @@
+[
+  {
+    "slug": "supersint-ll-x-0w8",
+    "name": "Supersint LL-X 0W8",
+    "category": "pc-engine",
+    "viscosity": "0W8",
+    "page": 4,
+    "tagline": "Fuel economy Engine oil",
+    "description": "Supersint LL-X 0W8 is an extremely fuel-efficient gasoline engine oil that was specially developed for modern energy-saving and hybrid vehicles from US and Asian manufacturers. Thanks to its high-quality base oils and a first-class additive package, it optimally protects the engine against wear and deposits over the entire change interval.",
+    "approvals": [],
+    "specs": [
+      "JASO GLV-1"
+    ],
+    "variants": [
+      {
+        "artNo": "0138670",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0138650",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0138630",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0138620",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0138610",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0138601",
+        "size": "1000 L IBC",
+        "pu": 1
+      },
+      {
+        "artNo": "0138600",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-x-0w16",
+    "name": "Supersint LL-X 0W16",
+    "category": "pc-engine",
+    "viscosity": "0W16",
+    "page": 5,
+    "tagline": "HC synthetic fuel economy petrol engine oil",
+    "description": "Supersint LL-X 0W16 is an extremely fuel-efficient petrol engine oil that was specially developed for modern energy-saving and hybrid vehicles from US and Asian manufacturers. With its high-quality base oils and a first-class additive package, it optimally protects the engine against wear and deposits over the entire period of the change interval.",
+    "approvals": [],
+    "specs": [
+      "API SP RC (Resource Conserving), API SN Plus RC",
+      "API SN Plus, API SN",
+      "ILSAC GF-6B"
+    ],
+    "variants": [
+      {
+        "artNo": "0139670",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0139650",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0139630",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0139620",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0139610",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0139600",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-fe-sae-0w20",
+    "name": "Supersint LL FE SAE 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 5,
+    "tagline": "HC synthetic special PAO-based VW engine oil",
+    "description": "Supersint LL FE SAE 0W20 is a new generation fuel-efficient engine oil. It was specially developed for the latest 2.0 TFSI 140 kW and 3.0 TDI CR 160 kW engines of the VW / Audi Group and may only be used for engines with specification 508 00/509 00 (not backwards compatible with 507 00 and older). A longer engine life, fuel savings (due to the extremely low viscosity class), efficient emissions system optimisation, outstanding engine cleanliness and optimum wear protection characterise this engine oil.",
+    "approvals": [
+      "VW 508 00",
+      "509 00"
+    ],
+    "specs": [
+      "ACEA C6, C5",
+      "API SP, API SN Plus",
+      "Ford WSS-M2C956-A1",
+      "ILSAC GF-6A",
+      "MB 229.72/229.71",
+      "Porsche C20",
+      "VW TL 525 77"
+    ],
+    "variants": [
+      {
+        "artNo": "0126070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0126050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0126030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0126020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0126010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0126000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-mb-v-0w20",
+    "name": "Supersint MB-V 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 5,
+    "tagline": "Premium performance low-friction engine oil",
+    "description": "Supersint MB-V 0W20 is an extremely fuel-efficient, low-friction engine oil for petrol and diesel engines, especially for high-load downsizing and hybrid engines and engines with start-stop systems. It also prevents damage to engine components caused by LSPI (early ignition, mainly in Opel engines). With this engine oil it is possible to achieve the specified fuel efficiency in the ultra-modern engines of leading manufacturers.",
+    "approvals": [],
+    "specs": [
+      "ACEA C6, C5",
+      "API SP, API RC, API SN Plus, API SN",
+      "ILSAC GF-6A/GF-5",
+      "Aston Martin",
+      "BMW Longlife-17 FE+/-14 FE+",
+      "Buick",
+      "Cadillac",
+      "Chevrolet",
+      "Chrysler MS 12145/MS 6395",
+      "Dodge",
+      "Fiat 9.55535-DM1/DSX/GSX",
+      "Kia",
+      "Ford WSS-M2C962-A1/954-A1/947B1/-A/M2C946-B1/-A/945-B-1/-A",
+      "Hyundai",
+      "GM dexosD™",
+      "GMC",
+      "Jaguar Land Rover STJLR.03.5006/51.5122",
+      "Suzuki",
+      "Mazda",
+      "MG",
+      "MB 229.72/229.71 (zwingend im Motor M254)",
+      "Toyota",
+      "Opel OV0401547-A20",
+      "Jeep",
+      "Lexus",
+      "Lincoln",
+      "Nissan",
+      "Roewe",
+      "Volvo VCC RBS0-2AE",
+      "VW VWC 53057"
+    ],
+    "variants": [
+      {
+        "artNo": "0119075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0119020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0119050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0119010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0119030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0119000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-2-0w20",
+    "name": "Superpower C-2 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 6,
+    "tagline": "Mid SAPS HC synthetic low-friction engine oil",
+    "description": "Superpower C-2 0W20 is a fuel-efficient, high performance car engine oil for petrol and diesel engines. It is characterised by excellent cold start properties and is recommended especially for General Motors and Opel car engines corresponding to Dexos 1. It also prevents premature fuel ignition (LSPI), which can lead to engine damage. It enables extended oil change intervals corresponding to the manufacturer's specification.",
+    "approvals": [],
+    "specs": [
+      "API SQ (RC), API SN Plus (RC), API SN (RC)",
+      "ILSAC GF-6A, ILSAC GF-5",
+      "Chrysler MS-6395",
+      "GM dexos 1™ Gen. 2 / GM 6094M",
+      "Fiat 9.55535-GSX/CR1",
+      "Ford WSS-M2C947-A"
+    ],
+    "variants": [
+      {
+        "artNo": "0851075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0851050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0851030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0851020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0851010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0851000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-x-f-0w20",
+    "name": "Supersint LL-X F 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 6,
+    "tagline": "Special Ford low-friction engine oil",
+    "description": "Supersint LL-X F 0W20 is a high performance engine oil developed especially for the latest generation of Ford diesel engines, offering reliable wear protection even at the lowest temperatures due to its viscosity range and special additives. It is specially designed for Ford diesel engines that require engine oil corresponding to the Ford specification M2C952-A1.",
+    "approvals": [],
+    "specs": [
+      "ACEA C6, C5",
+      "API SP, API SN Plus",
+      "ILSAC GF-6 A",
+      "Acura",
+      "Aston Martin",
+      "Buick",
+      "Cadillac",
+      "Chevrolet",
+      "Chrysler",
+      "Dodge",
+      "Fiat",
+      "Ford WSS-M2C962-A1/952-A1/947B1/947-A",
+      "GM DexosD™",
+      "GMC",
+      "Honda",
+      "Hyundai",
+      "Infiniti",
+      "Jeep",
+      "Kia",
+      "Lexus",
+      "JaguarLand Rover STJLR.03.5006",
+      "Lincoln",
+      "Mazda",
+      "MG",
+      "Mitsubishi",
+      "MB 229.71",
+      "Nissan",
+      "Perodua",
+      "Roewe",
+      "Scion",
+      "Opel OV 040 1547-A20",
+      "Subaru",
+      "Suzuki",
+      "Tata",
+      "Tianjin",
+      "Toyota"
+    ],
+    "variants": [
+      {
+        "artNo": "0232075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0232020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0232050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0232010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0232030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0232000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-psa-0w20",
+    "name": "Supersint PSA 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 6,
+    "tagline": "Extremly fuel-economy Motor Oil for PSA-Group cars",
+    "description": "Supersint PSA 0W20 is an extremely fuel-efficient (up to 4%) HC-Synthetic engine oil for petrol anddiesel engines from Peugeot and Citroen according to the EURO 6d-TEMP emission standard with diesel and petrol particle filter. It is not backwards compatible, i.e. it may only be filled into engines where the specifications allows it!",
+    "approvals": [],
+    "specs": [
+      "ACEA C6, C5",
+      "API SP",
+      "PSA Peugeot Citroen B71 2010",
+      "Stellantis FPW 9.55535/3",
+      "Fiat 9.55535-DM1/GSX"
+    ],
+    "variants": [
+      {
+        "artNo": "0247075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0247050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0247030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0247020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0247010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0247000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-gm-d1-0w20",
+    "name": "Supersint GM D1 0W20",
+    "category": "pc-engine",
+    "viscosity": "0W20",
+    "page": 7,
+    "tagline": "HC synthetic mid SAPS high performance low-friction engine oil",
+    "description": "Fuel-efficient, high performance car engine oil, also developed to prevent early ignition (LSPI) in modern GM (Opel) petrol engines in cars with/without turbochargers and American vehicles. It also has the capacity to meet the demanding requirements of modern hybrid vehicles. Suitable for very long oil change intervals corresponding to the manufacturer's specifications.",
+    "approvals": [],
+    "specs": [
+      "API SQ, API SP RC, API SN Plus RC (Resource Conserving)",
+      "API SN, API SM, API SL, API SJ ILSAC GF-6A/GF-5/GF-4/GF-3 Acura",
+      "Buick",
+      "Cadillac",
+      "Chrysler MS-6395",
+      "Chevrolet Dodge",
+      "Fiat 9.55535-GSX/-CR1",
+      "GMC",
+      "Jeep",
+      "GM dexos 1™ Gen 3/GM 6094M",
+      "Ford WSS-M2C962-A1/947-A/946-A/945-A"
+    ],
+    "variants": [
+      {
+        "artNo": "0123770",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0123750",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0123730",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123720",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123710",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123700",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-x-f-0w30",
+    "name": "Supersint LL-X F 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 7,
+    "tagline": "HC synthetic low SAPS high performance low-friction engine oil",
+    "description": "Supersint LL-X F 0W30 is a high performance engine oil specially developed for modern petrol and diesel car/van and light truck engines based on the Euro 4/5/6 emissions standards and especially for Ford Duratorq Euro 6 diesel engines, based on HC synthetic base oils in combination with the latest additive technology. It meets the requirements of the Ford WSS-M2C950-A specification and is mandatory for Ford Focus (from September 2014) and Mondeo (from 2015) 2.0-litre diesel engines. It is not backwards compatible with Ford engines that require a WSS-M2C913-B / 913-C / 925-B oil!",
+    "approvals": [],
+    "specs": [
+      "ACEA C2",
+      "API SN",
+      "Fiat 9.55535-GS1/DS1",
+      "Ford WSS-M2C 950-A",
+      "Honda",
+      "Jaguar Land Rover STJLR.03.5007",
+      "PSA B71 2312",
+      "VWC 53035",
+      "Jeep",
+      "Mitsubishi",
+      "Subaru",
+      "Suzuki",
+      "Toyota"
+    ],
+    "variants": [
+      {
+        "artNo": "0244075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0244020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0244050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0244010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0244030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0244000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-x-vfr-0w30",
+    "name": "Supersint LL-X VFR 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 7,
+    "tagline": "HC-Synthesis low-viscosity Engine Oil",
+    "description": "Supersint LL-X VFR 0W30 is a fuel-economy HC-Synthetic low-viscosity Engine oil for modern petrol and diesel engines in cars/SUV´s and vans with/without turbochargers and three-way catalytic converters. The excellent cold start behavior minimizes friction and wear and reduces emissions accordingly. It is particularly suitable for Volvo 5 and 6-cylinder engines that are equipped with variable valve control and a stroke control system and have to be filled in accordance with filling instruction VCC 95200377. Suitable for extended oil change intervals according to manufacturer specifications.",
+    "approvals": [],
+    "specs": [
+      "ACEA A5/B5",
+      "API SL, API CF",
+      "Volvo VCC 95200377",
+      "Ford WSS-M2C 920-A",
+      "Renault RN0700/RN0710"
+    ],
+    "variants": [
+      {
+        "artNo": "0234075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0234020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0234050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0234010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0234030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0234000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-12-fe-0w30",
+    "name": "Supersint LL-12 FE 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 8,
+    "tagline": "Synthetic low-friction engine oil for BMW",
+    "description": "Supersint LL-12 FE 0W30 is a superior performance, synthetic low SAPS engine oil, designed to provide exceptional engine protection even when starting at low temperatures. The lubricant delivers excellent wear protection and engine cleanliness and significantly enhances engine durability and fuel savings. It meets and exceeds the requirements of ACEA C2. Supersint LL-12 FE 0W30 is particulary designed for BMW Euro 6 diesel engines requiring BMW LongLife-12 FE engine oil specification, and BMW gasoline engines from 2002. It can also be used in engines requiring the ACEA C2 specification.",
+    "approvals": [],
+    "specs": [
+      "ACEA C2, A5/B5",
+      "API SP (RC)",
+      "ILSAC GF-6A",
+      "BMW Longlife-12 FE",
+      "Daimler Truck DTFR 15D100",
+      "Ford WSS-M2C950-A",
+      "MB 229.61/227.61",
+      "VW VWC 53035"
+    ],
+    "variants": [
+      {
+        "artNo": "0231075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0231020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0231050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0231010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0231030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0231000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-sl-pcx-0w30",
+    "name": "Supersint SL PCX 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 8,
+    "tagline": "Synthetic low-friction engine oil",
+    "description": "Supersint SL PCX 0W30 is a synthetic, extremely fuel-efficient low-friction engine oil and can be used in cars with/without turbocharging and especially for VW engines with a distributor pump and pump-nozzle injection. This oil is designed for extended maintenance intervals corresponding to the manufacturer's specification.",
+    "approvals": [],
+    "specs": [
+      "ACEA A5/B5",
+      "API SL, API CF",
+      "VW 503 00/506 00/506 01"
+    ],
+    "variants": [
+      {
+        "artNo": "0118070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0118050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0118030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0118020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0118010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0118000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-3-0w30",
+    "name": "Superpower C-3 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 8,
+    "tagline": "Premium HC synthetic engine oil",
+    "description": "This high performance, low-friction engine oil is suitable for modern car and vans with and without extended maintenance intervals. The base components from the HC synthetic technology and additives with low sulfated ash, phosphorus and sulfur content (low SAPS) and friction-reducing properties ensure the highest possible fuel savings and a reduction in harmful emissions. It is recommended for petrol and diesel engines when ACEA C2 specification engines are mandatory and increases the efficiency and life of three-way catalytic converters for petrol engines and other exhaust gas aftertreatment systems.",
+    "approvals": [],
+    "specs": [
+      "ACEA C2, C3",
+      "API SN",
+      "BMW Longlife-04",
+      "Fiat 9.55535-S 3",
+      "MB 229.52/229.51/229.31",
+      "Porsche C30",
+      "VW 504 00/507 00/503 00/506 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0809170",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0809120",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809150",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0809110",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809130",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809100",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-ps-jlr-0w30",
+    "name": "Superpower PS-JLR 0W30",
+    "category": "pc-engine",
+    "viscosity": "0W30",
+    "page": 9,
+    "tagline": "Synthetic “low SAPS” engine oil",
+    "description": "Superpower PS-JLR 0W30 is a synthetic low-friction engine oil for modern petrol and diesel engines in cars / SUVs and vans (especially PSA and Jaguar Land Rover) with / without a turbo charger and a three-way catalytic converter or diesel particulate filter. Due to its reduced HTHS viscosity, fuel consumption, friction and wear are minimised and emissions are reduced accordingly. Suitable for extended oil change intervals corresponding to the manufacturer's specifications.",
+    "approvals": [],
+    "specs": [
+      "a ACEA C1, C2",
+      "Fiat 9.55535-DS1/GS-1",
+      "JASO DL-1",
+      "Jaguar Land Rover STJLR.03.5007",
+      "PSA B71 2312/B71 2302"
+    ],
+    "variants": [
+      {
+        "artNo": "0246075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0246050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0246030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0246020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0246010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0246000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-fe-0w40",
+    "name": "Supersint FE 0W40",
+    "category": "pc-engine",
+    "viscosity": "0W40",
+    "page": 9,
+    "tagline": "HC synthetic high performance engine oil",
+    "description": "Supersint FE 0W40 is a fuel-efficient, high performance engine oil for car petrol and diesel engines with/without extended maintenance intervals. Excellent cold start properties and the minimisation of friction and wear characterise this oil.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "BMW Longlife-01",
+      "Fiat 9.55535-M2/Z2",
+      "Ford WSS-M2C937-A",
+      "PSA B71 2296",
+      "MB 229.5/226.5/229.3",
+      "Porsche A40",
+      "Renault RN0700/0710",
+      "VW 502 00/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0120075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0120050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0120030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0120020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0120010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0120000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-ll-x-f-5w20",
+    "name": "Supersint LL-X F 5W20",
+    "category": "pc-engine",
+    "viscosity": "5W20",
+    "page": 9,
+    "tagline": "Extremely fuel-efficient HC synthetic engine oil for Ford EcoBoost engines",
+    "description": "Supersint LL-X F 5W20 is a high performance engine oil specially developed for the latest generation of Ford petrol engines (EcoBoost), based on selected HC synthetic base oils in combination with the latest additive technology. It meets the requirements of the Ford WSS-M2C948-B specification and is mandatory for Ford EcoBoost 1.0 3-cylinder engines. In addition, it is strongly recommended for use in all petrol engines that require a WSS-M2C913-B / 913-C / 925-B oil.",
+    "approvals": [],
+    "specs": [
+      "ACEA C5",
+      "API SN",
+      "ILSAC GF-5",
+      "Ford WSS-M2C948-B/948-A",
+      "Jaguar Land Rover STJR.03.5004"
+    ],
+    "variants": [
+      {
+        "artNo": "0243075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0243050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0243030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0243020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0243010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0243000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-gm-d1-5w20",
+    "name": "Supersint GM D1 5W20",
+    "category": "pc-engine",
+    "viscosity": "5W20",
+    "page": 10,
+    "tagline": "Fuel-economy, High-Performance smooth-running engine oil",
+    "description": "Fuel-economy high-performance passenger car engine oil, also specially developed to prevent early ignition (LSPI). Modern GM (Opel) gasoline engines according to dexos 1™ Gen 3 in turbocharged/non-turbocharged passenger cars/vans and US vehicles to prevent In addition, it has the capability to meet the demanding requirements of modern day to meet hybrid vehicles. Suitable for the longest oil change intervals according to manufacturer specifications.",
+    "approvals": [],
+    "specs": [
+      "API SQ (RC), API SP (RC), API SN Plus (RC)",
+      "ILSAC GF-7A, ILSAC GF-6A, ILSAC GF-5",
+      "Chrysler MS-6395",
+      "dexos 1™ Gen 3",
+      "Ford WSS-M2C960-A/945-B1"
+    ],
+    "variants": [
+      {
+        "artNo": "0123670",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0123650",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0123630",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123620",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123610",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123600",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supergrade-ll-x-lsp-5w30",
+    "name": "Supergrade LL-X LSP 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 10,
+    "tagline": "Extremely fuel-efficient engine oil for the latest generation of Ford vehicles",
+    "description": "Supergrade LL-X LSP 5W30 is a low-friction engine oil based on HC synthetic base oils for petrol and diesel engines, especially recommended for use in the latest generation of Ford engines. It meets the requirements of the Ford specification M2C 913-D and is backwards compatible with the M2C 913-A/-B/-C specifications. Due to it being based on HC synthetic base oils and the latest additive technology, Supergrade LL-X LSP 5W30 is a low-viscosity, high shear engine oil that prevents deposits. It has very low friction losses and provides optimum wear protection. An M2C 913-D oil is mandatory for use in transit models with a 2.2 L Duratorq TDCI engine (from 04/2012)! It is strongly recommended for the other diesel engines (except KA (2009) and 1.9-litre TDI (VW engine)).",
+    "approvals": [],
+    "specs": [
+      "ACEA A1/B1, A5/B5",
+      "API SL, API CF",
+      "Ford M2C 913-D/913-C/913-B/913-A",
+      "Jaguar Land Rover STJLR.03.5003",
+      "Renault RN 0700/0710",
+      "VWC 53036"
+    ],
+    "variants": [
+      {
+        "artNo": "0242075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0242020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0242050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0242010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0242030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0242000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-1-5w30",
+    "name": "Superpower C-1 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 10,
+    "tagline": "Premium HC synthetic engine oil",
+    "description": "This high performance, low-friction engine oil is suitable for modern car and vans. It was specially developed for Mazda models with exhaust gas aftertreatment and turbocharging. The HC synthetic technology and additives with low sulfated ash, phosphorus and sulfur content (low SAPS) and friction-reducing properties ensure the highest possible fuel savings and a reduction in harmful emissions. It is recommended for petrol and diesel engines when an ACEA C1 specification engine oil is recommended. This premium oil reduces deposits in diesel particulate filters and increases the efficiency/life of three-way catalytic converters in petrol engines.",
+    "approvals": [],
+    "specs": [
+      "ACEA C1, C2",
+      "JASO DL-1",
+      "Mitsubishi",
+      "Ford WSS-M2C934-B",
+      "Mazda",
+      "Jaguar Land Rover STJR.03.5005"
+    ],
+    "variants": [
+      {
+        "artNo": "0128075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0128050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0128030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0128020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0128010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0128000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-2-5w30",
+    "name": "Superpower C-2 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 11,
+    "tagline": "Premium HC synthetic engine oil",
+    "description": "This high performance, low-friction engine oil is suitable for modern car and vans with and without extended maintenance intervals. The base components from the HC synthetic technology and additives with low sulfated ash, phosphorus and sulfur content (low SAPS) and friction-reducing properties ensure the highest possible fuel savings and a reduction in harmful emissions. It is recommended for petrol and diesel engines when ACEA C2 specification engines are mandatory and increases the efficiency and life of three-way catalytic converters for petrol engines and other exhaust gas aftertreatment systems.",
+    "approvals": [],
+    "specs": [
+      "ACEA C2, A5/B5",
+      "API SN, API CF",
+      "Fiat 9.55535-S1",
+      "Iveco 181811 Class SC1",
+      "Renault RN 0700",
+      "PSA B71 2290",
+      "Subaru",
+      "Suzuki",
+      "Toyota"
+    ],
+    "variants": [
+      {
+        "artNo": "0800075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0800050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0800030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0800020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0800010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0800000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-3-5w30",
+    "name": "Superpower C-3 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 11,
+    "tagline": "Premium HC synthetic engine oil",
+    "description": "Especially for BMW and Mercedes cars/vans/SUVs and VW Group vehicles even with extended maintenance intervals, which are fitted with exhaust gas aftertreatment systems. Exceptions include the inline 5-cylinder and V10 TDI-VW engines up to 2007, which are to be filled with a VW 506 01 oil (Supersint Longlife II 0W30). The thermal stability and low sulfated ash content ensure especially good piston cleanliness regardless of the fuel.",
+    "approvals": [
+      "BMW Longlife LL04",
+      "VW 504 00/507 00",
+      "MB approval 229.51"
+    ],
+    "specs": [
+      "ACEA C3, C2",
+      "API SP, API SN",
+      "Fiat 9.55535-S3",
+      "MB 229.31",
+      "Porsche C30"
+    ],
+    "variants": [
+      {
+        "artNo": "0808975",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0808950",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0808930",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808925",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808915",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808906",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-light-c-3-sae-5w30",
+    "name": "Supersint Light C-3 SAE 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 11,
+    "tagline": "HHC synthetic high performance low-friction engine oil",
+    "description": "Supersint Light C-3 SAE 5W30 is a specially developed low-friction engine oil based on HC synthetic base oils for petrol and diesel engines, which comply with the most important manufacturers’ specifications in the automotive industry at present. It is based on additives with a lower ash content (so-called mid SAPS), which are designed for use in modern car petrol and diesel engines. Supersint Light C-3 SAE 5W30 is designed to be shear stable and ensures compliance with the viscosity class over the entire change interval, even with a long oil life.",
+    "approvals": [],
+    "specs": [
+      "ACEA C3, C2",
+      "API SP, API CF",
+      "BMW Longlife-04",
+      "MB 229.51",
+      "VW 504 00/507 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0809920",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809910",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809900",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multi-superpower-c-3-5w30",
+    "name": "Multi Superpower C-3 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 12,
+    "tagline": "Premium HC-Synthetic smooth-running Engine oil",
+    "description": "Multi Superpower C-3 5W30 is a premium HC-Synthetic smooth-running engine oil for passenger cars, vans and SUVs from various premium manufacturers such as BMW, Mercedes Benz, Opel and the VW Group that are equipped with exhaust aftertreatment systems (exceptions are the in-line 5-cylinder and V10 TDI-VW engines built up to 2007, which are to be filled with an oil according to VW standard 506 01). The service life of the exhaust aftertreatment systems is extended due to the reduced formation of ash. Extended oil change intervals according to the manufacturer's instructions are possible.",
+    "approvals": [
+      "BMW Longlife LL04",
+      "VW 504 00/507 00",
+      "MB approval 229.51/229.52"
+    ],
+    "specs": [
+      ": ACEA C3",
+      "API SP, API CF",
+      "GM dexos2™",
+      "MB 229.31",
+      "Opel/Vauxhall OV0401547-G30/-D30",
+      "Porsche C30",
+      "VW 506 00/503 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0808875",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0808820",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808850",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0808810",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808830",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0808806",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-c-4-5w30",
+    "name": "Superpower C-4 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 12,
+    "tagline": "Premium HC synthetic engine oil",
+    "description": "This high performance, low-friction engine oil is suitable for modern car and vans with and without extended maintenance intervals. The base components from the HC synthetic technology and additives with low sulfated ash, phosphorus and sulfur content (low SAPS) and friction-reducing properties ensure the highest possible fuel savings and a reduction in harmful emissions. It was specially developed for Renault diesel engines and increases the efficiency and life of three-way catalytic converters for petrol engines and other exhaust gas aftertreatment systems.",
+    "approvals": [],
+    "specs": [
+      "ACEA C4, C3",
+      "Fiat 9.55535-S4",
+      "MB 226.51/229.51/229.31",
+      "Nissan",
+      "Renault RN 0720",
+      "Suzuki"
+    ],
+    "variants": [
+      {
+        "artNo": "0809075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0809050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0809030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0809000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-gm-d1-5w30",
+    "name": "Supersint GM D1 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 12,
+    "tagline": "High Performance “MID SAPS” engine oil",
+    "description": "Fuel-economy high-performance passenger car engine oil, also specially developed to prevent early ignition (LSPI). Modern GM (Opel) gasoline engines in turbocharged/non-turbocharged passenger cars/vans and US vehicles to prevent In addition. It meets the new dexos 1™ Gen. 3 and has the performance to meet the demanding requirements of modern hybrid vehicles Suitable for the longest oil change intervals according to manufacturer specifications.",
+    "approvals": [],
+    "specs": [
+      "API SQ (RC), API SP (RC), API SN Plus (RC)",
+      "ILSAC GF-7A, ILSAC GF-6A, ILSAC GF-5",
+      "Chrysler MS-6395/MS-13340",
+      "dexos 1™ Gen. 3",
+      "GM 6094M",
+      "Fiat 9.55535-GSX/CR1",
+      "Ford WSS-M2C961-A/947-A/946-A/946-B1/945-A/929-A",
+      "VWC 53034"
+    ],
+    "variants": [
+      {
+        "artNo": "0123570",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0123550",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0123530",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123520",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123510",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0123500",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-rn-5w30",
+    "name": "Supersint RN 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 13,
+    "tagline": "Synthetic low-friction engine oil for Renault/Dacia",
+    "description": "Supersint RN 5W30 is a superior performance passenger car engine oil. This product delivers superior protection against engine wear and sludge formation, extends drain intervals and is compatible with aftertreatment systems. It exceeds ACEA C3 requirements, and complies with the stringent requirements of all major OEM's. Applications Supersint RN 5W30 is especially developed for Euro 5 & 6 engines requiring the Renault RN 17 specifications.",
+    "approvals": [],
+    "specs": [
+      "ACEA C3, C2",
+      "API SP, API SN",
+      "BMW Longlife-19 FE/-12 FE/-04",
+      "Chrysler MS-11106",
+      "Fiat 9.55535-S3/S1",
+      "Ford M2C917-A",
+      "GM Dexos2/LL-A-025/LL-B-025",
+      "MB 229.52/ 229.51/229.31/226.52",
+      "Opel OV0401547(Dexos D)/OV0401547-D30/OV0401547-G30",
+      "PSA B71 2290",
+      "Renault RN17/RN0710/RN0700"
+    ],
+    "variants": [
+      {
+        "artNo": "0233075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0233020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0233050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0233010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0233030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0233000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-lsp-sae-5w30",
+    "name": "Supersint LSP SAE 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 13,
+    "tagline": "Premium HC-Synthetic Engine oil",
+    "description": "Fuel-saving motor oil, excellently suited for modern diesel and petrol engines in Cars, Vans, SUVs and transporters with/without turbochargers, even with extended oil change intervals. Carefully selected additives give this high-performance engine oil its excellent properties. Also suitable for pump-jet engines.",
+    "approvals": [
+      "MB approval 229.51/229.52"
+    ],
+    "specs": [
+      ": ACEA C2, C3",
+      "API SN Plus, API SN, API CF",
+      "BMW Longlife-04",
+      "Chrysler MS-11106",
+      "GM dexos2™",
+      "Fiat 9.55535-S3",
+      "Ford M2C 917-A",
+      "MB 229.31",
+      "Opel OV0401547-D30/-G30",
+      "Renault RN0700/RN0710",
+      "VW 502 00/505 00/505 01"
+    ],
+    "variants": [
+      {
+        "artNo": "0129570",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0129550",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0129530",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0129520",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0129510",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0129500",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "superpower-s-fp-5w30",
+    "name": "Superpower S-FP 5W30",
+    "category": "pc-engine",
+    "viscosity": "5W30",
+    "page": 13,
+    "tagline": "High-performance low-friction engine oil for vehicles of the Stellantis Group",
+    "description": "Superpower S-FP 5W30 is a high-performance low-friction engine oil for petrol and diesel engines with/without particulate filters (OPF/DPF)/turbo and was specially developed to meet the technical requirements of engines from the Stellantis Group (Citroen, Peugeot, DS, Opel, Vauxhall, Toyota, Fiat). It also protects against unwanted pre-ignition (LSPI) and is designed to protect and extend the life of the exhaust aftertreatment systems.",
+    "approvals": [],
+    "specs": [
+      "ACEA C3, C2",
+      "API SP",
+      "MB 229.51/229.31",
+      "PSA B71 2297/PSA B71 2290",
+      "Renault RN17",
+      "Stellantis FPW 9.55535/03"
+    ],
+    "variants": [
+      {
+        "artNo": "0248070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0248050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0248030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0248020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0248010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0248000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-fe-5w40",
+    "name": "Supersint FE 5W40",
+    "category": "pc-engine",
+    "viscosity": "5W40",
+    "page": 14,
+    "tagline": "Fuel-efficient low-friction engine oil",
+    "description": "Supersint FE 5W40 is a fuel-efficient, low-friction engine oil for car petrol and diesel engines with/without a turbocharger and direct fuel injection. It offers optimum protection against wear, even when the start-stop function is frequently used in city traffic and during long fully/partly-laden journeys. Extended oil changes are possible corresponding to the manufacturer's specifications.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SP, API CF",
+      "BMW Longlife-01",
+      "Chrysler MS-10725/12991",
+      "Fiat 9.55535-H2/M2/N2/Z2",
+      "MB 229.5/229.3",
+      "Opel GM-LL-B-025",
+      "Porsche A 40",
+      "PSA B71 2296",
+      "Renault RN 0700/0710",
+      "VW 502 00/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0125075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0125050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0125030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0125020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0125010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0125000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-fs-5w40",
+    "name": "Supersint FS 5W40",
+    "category": "pc-engine",
+    "viscosity": "5W40",
+    "page": 14,
+    "tagline": "HC synthetic high performance engine oil",
+    "description": "Supersint FS 5W40 is a fuel-efficient high performance engine oil for car petrol and diesel engines with/without turbochargers. It is suitable for extended oil change intervals corresponding to the specifications of the automotive manufacturers. With its modern additive package, it is characterised by continuous engine cleanliness and low oil consumption.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "BMW Longlife-01",
+      "Fiat 9.55535-H2/M2/N2",
+      "MB 229.3/226.5",
+      "Opel GM-LL-B-025",
+      "PSA B71 2296",
+      "Porsche A40",
+      "Renault RN0700/RN0710",
+      "VW 502 00/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0121060",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0121050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0121030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0121020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0121010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0121000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-pd-c-3-5w40",
+    "name": "Supersint PD C-3 5W40",
+    "category": "pc-engine",
+    "viscosity": "5W40",
+    "page": 14,
+    "tagline": "HC synthetic mid SAPS engine oil",
+    "description": "Fuel-efficient, high performance car/small truck engine oil for modern petrol and diesel engines with/without a turbocharger as well as a three-way catalytic converter or diesel particulate filter. The high-quality additives used ensure troublefree operation of the engines in all operating conditions. Suitable for very long oil change intervals corresponding to the manufacturer's specifications.",
+    "approvals": [
+      "MB approval 229.51"
+    ],
+    "specs": [
+      "ACEA C3, C2",
+      "API SN Plus, API SN, API CF",
+      "BMW Longlife-04",
+      "Chrysler MS-11106",
+      "GM dexos2",
+      "Fiat 9.55535-S3",
+      "Ford M2C 917-A",
+      "MB 229.51/229.31/226.5",
+      "Porsche C40",
+      "Renault RN0700/RN0710",
+      "VW 502 00/505 00/505 01"
+    ],
+    "variants": [
+      {
+        "artNo": "0124070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0124050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0124030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0124020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0124010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0124000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-fe-5w50",
+    "name": "Supersint FE 5W50",
+    "category": "pc-engine",
+    "viscosity": "5W50",
+    "page": 15,
+    "tagline": "HC Synthetic low-viscosity engine oil",
+    "description": "Supersint FE 5W50 is an HC synthetic low-viscosity motor oil with special additives and high shear stability, which means it can be used in modern petrol engines under the heaviest loads and high operating temperatures, as also in racing or with an extremely sporty driving style. Extended oil changes are possible in accordance with the manufacturer's instructions.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "MB 229.3/229.1",
+      "Porsche A 40",
+      "VW 501 01/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0130075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0130050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0130030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0130020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0130010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multi-light-10w30",
+    "name": "Multi-Light 10W30",
+    "category": "pc-engine",
+    "viscosity": "10W30",
+    "page": 15,
+    "tagline": "High performance low-friction engine oil",
+    "description": "Multi-Light is a modern high performance, low-friction engine oil for petrol and diesel engines with/without turbocharging. It is characterised by excellent cold start properties and the minimisation of friction and wear. Multi-Light 10W30 enables extended oil change intervals corresponding to the manufacturer's specification and ensures safe operation under all operating conditions.",
+    "approvals": [],
+    "specs": [
+      "API SN, API CF",
+      "ILSAC GF-5",
+      "Chrysler MS-6395",
+      "Daewoo",
+      "Daihatsu",
+      "Fiat 9.55535CR-1",
+      "GM 6094M",
+      "Honda",
+      "Hyundai",
+      "Isuzu",
+      "Kia",
+      "Mazda",
+      "Mitsubishi",
+      "Nissan",
+      "SsangYong",
+      "Subaru",
+      "Suzuki",
+      "Toyota"
+    ],
+    "variants": [
+      {
+        "artNo": "0263070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0263050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0263030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0263020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0263010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multi-light-10w40",
+    "name": "Multi-Light 10W40",
+    "category": "pc-engine",
+    "viscosity": "10W40",
+    "page": 15,
+    "tagline": "HC synthetic low-friction engine oil",
+    "description": "Multi-Light 10W40 is a modern high performance, low-friction engine oil for petrol and diesel engines with and without turbocharging. It is characterised by excellent cold start properties and the minimisation of friction and wear. MultiLight 10W40 enables extended oil change intervals corresponding to the manufacturer's specification and ensures safe operation under all operating conditions.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "BMW Longlife-01",
+      "MB 229.1/228.1",
+      "Renault 0700/0710",
+      "VW 501 01/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0260075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0260050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0260030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0260020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0260010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0260000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supersint-fe-10w60",
+    "name": "Supersint FE 10W60",
+    "category": "pc-engine",
+    "viscosity": "10W60",
+    "page": 16,
+    "tagline": "HC synthetic ultra high performance engine oil",
+    "description": "Supersint FE 10W60 is an ultra high performance engine oil for different car models with and without extended maintenance intervals. Carefully selected, highly effective additives give this engine oil outstanding properties.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "BMW M Series",
+      "Longlife-01",
+      "Fiat 9.55535-H3",
+      "MB 229.3",
+      "VW 501 01/505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0127075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0127050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0127030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0127020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0127010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0127000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multigrade-t-15w40",
+    "name": "Multigrade T 15W40",
+    "category": "pc-engine",
+    "viscosity": "15W40",
+    "page": 16,
+    "tagline": "High performance engine oil",
+    "description": "For all year round use in mixed fleets under normal operating conditions. Exceeds the performance requirements of modern petrol and diesel engines with and without turbocharging. It ensures the full exploitation of the oil and filter change intervals permitted by the engine manufacturers and maintains its all year round properties at all times. Multigrade T 15W40 is a premium product in a new generation of engine oils for the highest engine loads.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API CF-4, API SN",
+      "MAN 3275-1/271",
+      "MB 228.1/229.1",
+      "MACK EO-L",
+      "Volvo VDS",
+      "VW 500 00/505 00/501 01",
+      "Allison C-4",
+      "MTU Type 2"
+    ],
+    "variants": [
+      {
+        "artNo": "0340075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0340050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0340030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0340020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0340010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0340000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "record-hd-20w50",
+    "name": "Record HD 20W50",
+    "category": "pc-engine",
+    "viscosity": "20W50",
+    "page": 16,
+    "tagline": "Mineral oil based Multigrade Engine oil",
+    "description": "Particularly non-ageing base oil and modern additives guarantee a multigrade oil with a high level of quality, which has an excellent effect, especially with regard to detergent, dipergent and anti-wear properties. It is used in petrol and diesel engines, also with turbochargers, for which multigrade oils are prescribed according to the manufacturer's specifications.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4",
+      "API SN, API CF",
+      "MB 229.1",
+      "VW 501 00/ 505 00"
+    ],
+    "variants": [
+      {
+        "artNo": "0347070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0347050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0347030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0347020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0347010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0806500",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-race-power-20w60",
+    "name": "EMKA Race Power 20W60",
+    "category": "pc-engine",
+    "viscosity": "20W60",
+    "page": 17,
+    "tagline": "Fully synthetic (PAO/ester) Engine Oil for use in Motorsports",
+    "description": "EMKA RACE Power 20W60 is an extremely shear-stable, fully synthetic smoothrunning engine oil and was specially developed for modern petrol engines for use in motorsports in long-distance and mountain races under the heaviest loads. Due to the pure PAO/ester formulation plus a special additive package and the extreme shear stability, this engine oil shows no loss of viscosity over the entire change interval and is therefore ideally suited for extremely sporty and extremely stressful racing use. It can also (but only) be used in overhauled engines of historic vehicles used in racing.",
+    "approvals": [],
+    "specs": [],
+    "variants": [
+      {
+        "artNo": "0327070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0327050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0327030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0327020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0327010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-iv-ls-0w20",
+    "name": "EMKA Cargo IV-LS 0W20",
+    "category": "hd-engine",
+    "viscosity": "0W20",
+    "page": 17,
+    "tagline": "HC synthetic Diesel Engine Oil for Iveco Engines",
+    "description": "EMKA Cargo IV-LS 0W20 is a Synthetic based formulation engine oil to offer ultimate performance and protection for the engine. Its low SAPS formulation offers outstanding protection for the particulate filter against combustion residues, also providing oil drain interval extension and ultimate Fuel Economy benefits, to reduce the TCO (Total Cost of Ownership).",
+    "approvals": [],
+    "specs": [
+      "IVECO 18-1804 CLASSE TLV LS"
+    ],
+    "variants": [
+      {
+        "artNo": "0228030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0228020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0228010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0228000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-extra-5w20",
+    "name": "EMKA Cargo Extra 5W20",
+    "category": "hd-engine",
+    "viscosity": "5W20",
+    "page": 17,
+    "tagline": "Premium HC-Synthetic Low-SAPS-Motor Oil, specifically for EURO 6 D-Motors from MAN and Scania",
+    "description": "EMKA Cargo Extra 5W20 is a Premium HC-Synthetic Low-SAPS engine oil of the latest generation and very low viscosity, specially developed for MAN and Scania Euro 6 D diesel engines in trucks and buses. It features exceptional fuel economy and excellent thermal stability. Only fill in engines where these specifications are required! This engine oil is not backward compatible with older specifications, do not mix! The operating instructions of the engine manufacturer must be observed.",
+    "approvals": [],
+    "specs": [
+      "MAN M 3977",
+      "Scania LDF-5",
+      "Iveco Euro 6 D-Motors"
+    ],
+    "variants": [
+      {
+        "artNo": "0211050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0211010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0211030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0211000",
+        "size": "Tank",
+        "pu": 1
+      },
+      {
+        "artNo": "0211020",
+        "size": "60 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-e6-5w30",
+    "name": "EMKA Cargo E6 5W30",
+    "category": "hd-engine",
+    "viscosity": "5W30",
+    "page": 18,
+    "tagline": "Synthetic ultra high performance diesel engine oil",
+    "description": "EMKA Cargo E6 5W30 is a synthetic, high performance engine oil for Euro IV to Euro VI diesel and gas-powered engines in trucks, buses and work machinery with/without turbocharging and with/without a diesel particulate filter and/or catalytic converter (SCR). It is particularly suitable in difficult conditio ns of use and weather conditions and is also fuel-efficient in combination with low-sulfur diesel fuel. EMKA Cargo E6 5W30 offers excellent wear protection and can be used according to the manufacturer's specification for oil change intervals up to over 100,000 km.",
+    "approvals": [
+      "Deutz IV-18 LA",
+      "MAN M3677",
+      "Daimler Truck DTFR 15C110 (MB 228.51)",
+      "Volvo VDS-4",
+      "Mack EO-O Premium Plus",
+      "Renault VI RLD-3"
+    ],
+    "specs": [
+      "ACEA E6, E7, E8, E9, E11",
+      "API CK-4, API SN",
+      "DAF Extended Drain",
+      "Daimler Truck DTFR 15C100 (MB 228.31)",
+      "Detroit Diesel 93K222/93K218",
+      "FORD WSS-M2C213-A1",
+      "Mack EOS4.5/EO-O Premium Plus/EO-N Premium Plus",
+      "MAN M3677/M3477/M3277/M3271-1",
+      "Iveco 18-1804 TLS E6",
+      "Renault VI RXD/RGD/RLD-4/-3/-2",
+      "Scania LDF-4",
+      "Volvo VDS-4.5/VDS-4",
+      "CAT ECF-3",
+      "Cummins CES 20086/81",
+      "Deutz DQC IV-10 LA",
+      "JASO DH-2",
+      "MTU DDC Typ 3.1",
+      "Voith Retarder Class B"
+    ],
+    "variants": [
+      {
+        "artNo": "0227050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0227030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0227020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0227010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0227000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-plus-5w30",
+    "name": "EMKA Cargo Plus 5W30",
+    "category": "hd-engine",
+    "viscosity": "5W30",
+    "page": 18,
+    "tagline": "HC-Synthese Low-SAPS Motor Oil according to API FA-4",
+    "description": "EMKA Cargo Plus 5W30 is a HC-Synthetic Low-SAPS engine oil of the latest generation with a low Viscosity, which is specifically developed for Volvo and Mercedes Benz Euro 6 diesel engines in trucks,buses and work machines, but also for other manufacturer's engines which require an engine oil according to API FA-4 requirements. It is characterized by lower fuel economy, increased oxidation and shear stability as well as improved protection against wear. Only fill in if an engine oil according to API FA-4 is specified! This engine oil is not backward compatible with older specifications! The operating instructions of the engine manufacturer must be observed.",
+    "approvals": [],
+    "specs": [
+      "API FA-4, SN",
+      "Cummins CES 20087",
+      "Detroit Diesel DDC 93K223",
+      "DTFR 15C130 (MB 228.61)",
+      "Ford M2C214-B1",
+      "Mack EO-S 5",
+      "Renault RLD-5",
+      "Volvo VDS-5"
+    ],
+    "variants": [
+      {
+        "artNo": "0210050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0210010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0210030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0210000",
+        "size": "Tank",
+        "pu": 1
+      },
+      {
+        "artNo": "0210020",
+        "size": "60 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supergrade-bfl-10w30",
+    "name": "Supergrade BFL 10W30",
+    "category": "hd-engine",
+    "viscosity": "10W30",
+    "page": 18,
+    "tagline": "Super high performance diesel engine oil",
+    "description": "Supergrade BFL 10W30 is designed for truck and work machinery diesel engines with a diesel particulate filter (DPF) and / or catalytic converter (SCR) up to the emission standard Euro V or US EPA TIER 4 Final in construction, agricultural and forestry work machinery and trucks. The manufacturer's specifications must be observed.",
+    "approvals": [],
+    "specs": [
+      "ACEA E11, E9, E8, E6, E7",
+      "API CK-4, CJ-4, CI-4+, CI-4, CH-4, SN",
+      "JASO DH-2",
+      "CAT ECF-3",
+      "Komatsu EO-DH2",
+      "Deutz DQC IV-10 LA",
+      "MTU Typ 3.1",
+      "Cummins CES 20086/81",
+      "Daimler Truck DTFR 15C110 (MB 228.51)/DTFR 15C100 (MB 228.31)",
+      "Detroit Diesel DDC 93K222/93K218",
+      "Mack EOS-4.5",
+      "MAN 3477/3575/3275",
+      "Renault RLD-4",
+      "Volvo VDS-4.5"
+    ],
+    "variants": [
+      {
+        "artNo": "0249550",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0249530",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0249520",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0249510",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0249500",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-fa-10w30",
+    "name": "EMKA Cargo FA 10W30",
+    "category": "hd-engine",
+    "viscosity": "10W30",
+    "page": 19,
+    "tagline": "Fuel Economy Longlife Engine Oil for Commercial Vehicles with/without Exhaust Aftertreatment",
+    "description": "EMKA Cargo FA 10W30 is a fully synthetic engine oil formulated with StrongTechTM technology, engineered to stay stronger for longer, forming a uniquely strong fluid film to extend drain intervals and engine life, maximize performance and keep your business and your trucks moving. This helps in extending engine life and reduces the total cost of ownership. EMKA Cargo FA 10W30 is a low SAPS oil that is suitable for latest generation heavy duty diesel applications including modern, high-output, low emission engines fitted with emission control systems using DPF, SCR, DOC and EGR technologies.",
+    "approvals": [],
+    "specs": [
+      "API FA-4/SN",
+      "Daimler Truck DTFR 15C130 (MB 228.61)",
+      "Detroit Diesel DDC 93K223",
+      "Cummins CES 20087"
+    ],
+    "variants": [
+      {
+        "artNo": "0222030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0222000",
+        "size": "Tank",
+        "pu": 1
+      },
+      {
+        "artNo": "0222020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0222010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emka-cargo-lsp-10w40",
+    "name": "EMKA Cargo LSP 10W40",
+    "category": "hd-engine",
+    "viscosity": "10W40",
+    "page": 19,
+    "tagline": "Premium low-friction diesel engine oil for commercial vehicles with exhaust gas aftertreatment",
+    "description": "EMKA Cargo LSP 10W40 is a revolutionary synthetic, long life low-friction engine oil for diesel and gas engines in emission class Euro 0 to 5 in trucks, buses and work machinery. It is equipped with a new additive technology that contains no heavy metals. This is particularly beneficial for vehicles with exhaust gas aftertreatment systems, such as a particulate filter or catalytic converter, which are not affected by this additive technology. The thermal stability and the low sulfated ash content prevent piston deposits.",
+    "approvals": [
+      "Deutz IV-18 LA",
+      "Daimler Truck DTFR 15C110 (MB 228.51)"
+    ],
+    "specs": [
+      "ACEA E11, E8, E9, E6, E7",
+      "API CK-4, API CJ-4, API SN",
+      "DAF HP-2",
+      "Daimler Truck DTFR 15C110 (MB 228.51)/DTFR 15C100 (MB 228.31)",
+      "Detroit Diesel 93K222/93K218",
+      "Iveco 18-1804 TLS E9",
+      "MACK EOS-4.5/EO-N/EO-O Premium Plus",
+      "MAN 3477/3775/ 3575/3275/3271-1",
+      "Renault VI RLD-3/RXD/RGD",
+      "Scania Low Ash",
+      "Volvo VDS-4.5",
+      "JASO DH-2",
+      "CAT ECF-3",
+      "MTU DDC Typ 3.1",
+      "Cummins CES 20086/81/78/77/76",
+      "Deutz DQC IV-18 LA/IV-10 LA (TTCD)",
+      "Voith Retarder “B”"
+    ],
+    "variants": [
+      {
+        "artNo": "0224070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0224020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0224050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0224010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0224030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0224000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "supergrade-ll-x-10w40",
+    "name": "Supergrade LL-X 10W40",
+    "category": "hd-engine",
+    "viscosity": "10W40",
+    "page": 19,
+    "tagline": "Super high performance HC synthetic low-friction engine oil",
+    "description": "Supergrade LL-X 10W40 is an HC synthetic, low-friction engine oil for petrol and diesel engines. It is designed for use in mixed fleets where petrol and diesel engines in cars, trucks and work machinery are operated with and without turbocharging. Due to the very high thermal load capacity, it ensures a stable lubricating film, thus enabling extended oil change intervals corresponding to the manufacturer's specification.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4, E7",
+      "API CI-4, API SL",
+      "DAF",
+      "Detroit Diesel DDC 93K215",
+      "Daimler Truck DTFR 15B110 (MB 228.3)",
+      "Daimler Truck DTFR 13B110 (MB 235.28)",
+      "MACK EO-N/EO-M PLUS",
+      "MAN 3275-1",
+      "MB 229.1",
+      "Renault VI RLD-2",
+      "Volvo VDS-3",
+      "Voith Retarder B",
+      "VW 500 00/501 01/505 00",
+      "Global DHD-1",
+      "JASO DH-1",
+      "Allison C-4",
+      "CAT ECF-2/TO-2",
+      "Cummins CES 20076/77/78",
+      "Deutz DQC III-10",
+      "MTU Type 2"
+    ],
+    "variants": [
+      {
+        "artNo": "0245075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "0245020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0245050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0245010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0245030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0245000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "turbo-super-lsp-15w40",
+    "name": "Turbo Super LSP 15W40",
+    "category": "hd-engine",
+    "viscosity": "15W40",
+    "page": 20,
+    "tagline": "Low SAPS and low-friction diesel engine oil",
+    "description": "Specially developed \"low SAPS\" engine oil for use in Euro VI and Euro V diesel commercial vehicle engines. with and without exhaust gas aftertreatment and turbocharging under severe operating conditions, even with extended maintenance intervals. It is a fuel-efficient engine oil based on high-quality base oils and the latest additive technology with exceptional protection again",
+    "approvals": [],
+    "specs": [
+      "ACEA E9, E7, E6",
+      "API CK-4, API CJ-4, API CI-4+, API SN",
+      "JASO DH-2",
+      "Global DHD-1",
+      "Daimler Truck DTFR 15C110 (MB 228.51)/DTFR 15C100 (MB 228.31)",
+      "MAN 3775/3575/3277",
+      "Renault VI RLD-4",
+      "Ford WSS-M2C171-F1",
+      "MACK EO-S 4.5",
+      "Volvo VDS-4.5",
+      "SDFG OM 1901-A",
+      "Detroit Diesel DDC 93K222/93K218",
+      "CAT ECF-3/ ECF-2",
+      "Cummins CES 20086",
+      "Deutz DQC III-10 LA",
+      "MTU Typ 2.1"
+    ],
+    "variants": [
+      {
+        "artNo": "0323050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "0323030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0323020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0323010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "0323000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "turbo-super-shpd-15w40",
+    "name": "Turbo Super SHPD 15W40",
+    "category": "hd-engine",
+    "viscosity": "15W40",
+    "page": 20,
+    "tagline": "Super high performance diesel engine oil",
+    "description": "Turbo Super SHPD 15W40 is a super high performance diesel engine oil for use in mixed fleets, even under severe operating conditions. Exceeds the performance equirements of modern petrol and Euro V diesel engines with and without turbocharging. It has excellent cold start properties and reduces wear and fuel consumption. Turbo Super SHPD 15W40 enables extended oil change intervals corresponding to the manufacturer's specification.",
+    "approvals": [
+      "Daimler Truck DTFR 15B110 (MB 228.3)"
+    ],
+    "specs": [
+      "ACEA A3/B4, E7",
+      "API CI-4, API SM",
+      "DAF",
+      "Daimler Truck DTFR 15B110 (MB 228.3)/MB 229.1",
+      "Detroit Diesel DDC 93K215",
+      "MAN M3275-1",
+      "MACK EO-N",
+      "Iveco 18-1804 T2 E7",
+      "Renault VI RLD-2",
+      "Volvo VDS-3",
+      "Allison C-4/TES 439",
+      "Global DHD-1",
+      "Jaso DH-1",
+      "CAT ECF-2/TO-2",
+      "Cummins CES 20078/77/76",
+      "Deutz DQC III-10",
+      "John Deere JDQ 78A",
+      "MTU Typ 2"
+    ],
+    "variants": [
+      {
+        "artNo": "9621045",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "9621048",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621046",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "9621049",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621047",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621050",
+        "size": "1000 L IBC",
+        "pu": 1
+      },
+      {
+        "artNo": "0320000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "turbo-super-shpd-20w50",
+    "name": "Turbo Super SHPD 20W50",
+    "category": "hd-engine",
+    "viscosity": "20W50",
+    "page": 20,
+    "tagline": "Super high performance diesel engine oil (SHPD)",
+    "description": "Super high performance engine oil especially for heavy and turbocharged diesel engines in trucks, work machinery and buses operated under severe operating conditions. Maintains the honing image of the cylinder surfaces (no “bore polishing”), optimal piston cleanliness (on the ring grooves and piston rings) and low oil consumption.",
+    "approvals": [],
+    "specs": [
+      "ACEA A3/B4, E7",
+      "API CI-4, API SM, API CF",
+      "DAF",
+      "MB 229.1",
+      "Detroit Diesel DDC 93K215",
+      "MAN M3271-1",
+      "MACK EO-N",
+      "Iveco 18-1804 T2 E7",
+      "Renault VI RLD-2",
+      "Volvo VDS-3",
+      "Allison C-4/TES 439",
+      "Global DHD-1",
+      "Jaso DH-1",
+      "CAT ECF-2/TO-2",
+      "Cummins CES 20078/77/76",
+      "Deutz DQC III-10",
+      "John Deere JDQ 78A",
+      "MTU Typ 2"
+    ],
+    "variants": [
+      {
+        "artNo": "9621055",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "9621056",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "9621057",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621058",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621059",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "9621060",
+        "size": "1000 L IBC",
+        "pu": 1
+      },
+      {
+        "artNo": "0326000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-atf-7g",
+    "name": "Transmatic ATF 7G",
+    "category": "atf",
+    "viscosity": null,
+    "page": 23,
+    "tagline": null,
+    "description": "Transmatic ATF 7G is an HC synthetic-based automatic transmission oil for the latest generation of modern automatic transmissions, with and without a controlled converter lockup clutch. Thanks to its special formulation, it provides maximum lubrication and wear protection in every operating condition. It is particularly suitable in modern Mercedes Benz 7-speed automatic transmissions. The operating regulations of the commercial vehicle and gear manufacturers must be observed.",
+    "approvals": [],
+    "specs": [
+      "Aisin Warner JWS 3309",
+      "BMW 5 Series/7045E (3 Series)/LA 2634/LT 71141",
+      "Daimler Truck DTFR 13C100 (MB 236.1)/DTFR 13C120 (MB 236.2)/DTFR 38B100 (MB 236.3)",
+      "Daimler Truck DTFR 13C140 (MB 236.7)/(MB 236.93/replaces 236.9)",
+      "Daimler Truck DTFR 13C170/ DTFR 13C110 (MB 236.11)/DTFR 13C160 (MB 236.81)",
+      "Ford FNR5",
+      "XL-12 Transfer Case",
+      "GM Auto Trak II Transfer Case",
+      "Honda ATF Z-1",
+      "Idemitsu K 17",
+      "KIA Red-1",
+      "Mazda ATF-M III/ATF-M-V",
+      "Hyundai/Kia JWS 3314/JWS 3317/SP-II/SP-III",
+      "JASO 1-A",
+      "MOPAR AS68RC",
+      "MB 236.5/.6/.10/.14",
+      "PSA AL-4",
+      "Renault DPO",
+      "Mitsubishi Diaqueen ATF-J3/SP-II/SP-III",
+      "Nissan 402/Matic-D/J/K",
+      "Subaru ATF/ATF-HP",
+      "Suzuki 3314/3317",
+      "Texaco ETL-7045E/ETL-8072B/N402",
+      "Toyota T/T-II/TIII/T-IV",
+      "Volvo 1161540/1161640/4 Speed (P/N 1161621)",
+      "VW G 052 162/990/G 055 025",
+      "ZF TE-ML 09/11 (3/4/5 Speed)"
+    ],
+    "variants": [
+      {
+        "artNo": "1439070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1439020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1439050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1439010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1439030",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-atf-mb-9g",
+    "name": "Transmatic ATF MB 9G",
+    "category": "atf",
+    "viscosity": null,
+    "page": 25,
+    "tagline": null,
+    "description": "Transmatic ATF MB 9G is a HC-synthesis based automatic transmission oil of the latest generation, specially developed for the Mercedes Benz 9-speed automatic transmissions (9G-TRONIC) 725.0/725.1 and 4MATIC. The reduced viscosity increases efficiency, which leads to a reduction in fuel consumption and guarantees flawless function. Use in previous transmissions according to 236.15/236.14/236.12 and 236.10 is not permitted and can lead to transmission damage! Please observe the manufacturer's operating instructions.",
+    "approvals": [],
+    "specs": [
+      "Aisin Warner AW-2",
+      "BMW 83 22 2 413 477 (ATF7)",
+      "Ford Mercon ULV / M2C949-A",
+      "GM Dexron ULV ATF",
+      "Mazda ATF A7",
+      "MB 236.17/236.16",
+      "Nissan Matic P",
+      "VW G 053 001",
+      "(V1/26)"
+    ],
+    "variants": [
+      {
+        "artNo": "1433370",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1433320",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1433350",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1433310",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1433330",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-atf-multi-fluid",
+    "name": "Transmatic ATF Multi Fluid",
+    "category": "atf",
+    "viscosity": null,
+    "page": 25,
+    "tagline": null,
+    "description": "Transmatic ATF Multi Fluid is a synthetic PAO-based automatic transmission oil and was developed for all new generation ZF 8-speed automatic transmissions and some 6-speed automatic transmissions, such as 8HP45, 8HP55, 8HP70, 8HP90, for 6-speed transmissions 6HP19X for the AUDI Q7, 6HP19A and 6HP28AF, taking into account the manufacturer's original part number. It can be used as a replacement for ZF-LIFEGUARDFLUID 8 outside the warranty period.",
+    "approvals": [],
+    "specs": [
+      "Aisin Warner AW-1",
+      "Audi G 055 005/G 055 162/G 052 540",
+      "BMW 83 22 0 142 516/83 22 2 152 426/83 22 2 305 397",
+      "DSIH 6p805 (Geely, Ssangyong, Mahindra 6sp)",
+      "Honda ATF DW-1",
+      "Hyundai NWS-9638",
+      "Hyundai/Kia SP-IV/SPH-IV/ SP-IV RR",
+      "JASO 1A-LV",
+      "MB 236.12/.14/.41",
+      "Nissan Matic-S/-W",
+      "Mitsubishi ATF-J3/ ATF-PA/SP-IV",
+      "Saab 93 165 147",
+      "Toyota WS (JWS 3324)",
+      "Volvo 6 Speed MY 2011-2013 (P/N 31256774/312566/31256675)",
+      "VW G 052 540/G 055 005/G 055 162/G 055 540 A2/G 060 162",
+      "ZF LIFEGUARD FLUID 8"
+    ],
+    "variants": [
+      {
+        "artNo": "1433170",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1433120",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1433150",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1433110",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1433130",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-atf-bvz",
+    "name": "Transmatic ATF BVZ",
+    "category": "atf",
+    "viscosity": null,
+    "page": 25,
+    "tagline": null,
+    "description": "Transmatic ATF BVZ is a synthetic automatic transmission oil of the latest generation and was developed for all ZF 6-speed automatic transmissions, such as 6HP19/6HP19A/6HP19X (not the Audi /6HP21/6HP26/6HP26X/6HP26A61 (not with the Audi W12 engine)/6HP28/6HP28X/6HP28A61/6HP32/6HP32A/6HP 32X. It can be used as a replacement for ZF-LIFEGUARD 6 (ZF no. S671 090 255) outside the warranty period.",
+    "approvals": [],
+    "specs": [
+      "AML Oil No. 4G4319A509/AA/S",
+      "Audi/VW Oil No. G 055 005 A1/A2/A6",
+      "Bentley Oil No. PY112995PA",
+      "BMW Oil No. 83 22 0 142 516",
+      "BMW Oil No. 83 22 2 305 396",
+      "Hyundai Oil No. 040000C90SG",
+      "Jaguar Oil No. Jaguar Fluid 8432",
+      "Land Rover Oil No. TYK500050",
+      "Maserati Oil No. 231603",
+      "Volvo 97342 (AT 102)"
+    ],
+    "variants": [
+      {
+        "artNo": "1434070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1434020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1434050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1434010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1434030",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "universal-atf-3000",
+    "name": "Universal ATF 3000",
+    "category": "atf",
+    "viscosity": null,
+    "page": 26,
+    "tagline": null,
+    "description": "Universal ATF 3000 is a rationalisation alternative for Dexron IID and Suffix A specification automatic transmission fluids. It can be used in automatic transmissions, power steering, powershift clutches and for hydraulic applications in cars, commercial vehicles and work machinery. The operating regulations of the manufacturers must be observed.",
+    "approvals": [],
+    "specs": [
+      "GM Dexron II D",
+      "ATF Suffix A",
+      "Daimler Truck DTFR 13C120 (236.2)/DTFR 13C140 (236.7)",
+      "Ford Mercon/SQM-2C9010B/M2C138-CJ/M2C166-H/M2C185-A",
+      "MAN 339 Typ Z1",
+      "MB 236.6",
+      "CAT TO-2",
+      "Allison C-4",
+      "VOITH H 55.6335.XX",
+      "Renk-Doromat",
+      "ZF TE-ML 03D/04D/05L/11A/14A/17C"
+    ],
+    "variants": [
+      {
+        "artNo": "1420675",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1420050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1420030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1420020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1420010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-dexron-iii-h",
+    "name": "Transmatic Dexron III H",
+    "category": "atf",
+    "viscosity": null,
+    "page": 27,
+    "tagline": null,
+    "description": "Transmatic ATF Dexron III H is an automatic transmission oil based on HC and PAO base oils for use in the latest generation of automatic transmissions with/ without a controlled converter lockup clutch (GKÜB0, clutch, hydraulic and steering systems as well as auxiliary drives in cars and commercial vehicles. The very low flow point (-54°C) guarantees the function of the transmission even at low temperatures.",
+    "approvals": [],
+    "specs": [
+      "GM Dexron III H",
+      "Allison C-4/TES 389",
+      "BMW 83 22 9 407 807/83 22 9 407 858",
+      "Daimler Truck DTFR 13C100 (MB 236.1)/DTFR 13C140 (MB 236.7)",
+      "Daimler Truck DTFR 13C170 (MB 236.93/replaces 236.9)",
+      "MAN 339 Typ L1/V2/ Z2",
+      "MB 236.6/236.10",
+      "Volvo 97341/97340/1161521/1161511",
+      "VOITH H 55.6336.3x Extended Drain (G1363)",
+      "VW G 052 162 (TL 521 62)",
+      "Ford Mercon",
+      "ZF TE-ML 02F/03D/04D/09/11B/14A/17C"
+    ],
+    "variants": [
+      {
+        "artNo": "1435070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1435050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1435030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1435020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1435010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-cvt-fluid",
+    "name": "Transmatic CVT Fluid",
+    "category": "atf",
+    "viscosity": null,
+    "page": 27,
+    "tagline": null,
+    "description": "Transmatic CVT Fluid is a new generation automatic transmission oil for CVT transmissions (continuously variable automatic transmissions). It guarantees optimum power transmission and therefore guarantees the optimal function of the transmission, even with maximum mechanical stress on the push belts.",
+    "approvals": [],
+    "specs": [
+      "Audi/VW TL 525 16/G 052 516/TL 521 80/G 052 180",
+      "BMW 83 22 0 136 376/83 22 0 429 154/ EZL 799/799A",
+      "Daihatsu Ammix CVTF-DFE/CVTF-DC",
+      "Dodge/Chrysler/Jeep/MOPAR CVTF+4",
+      "Ford Mercon/M2C933-A/M2C928-A",
+      "GM/Saturn DEX-CVT/GM CVT",
+      "Honda HMMF (nicht bei starting clutch/Anfahrkupplung)/HCF-2(08200-HCF2)/CVT",
+      "Hyundai/Kia SP-CVT-1",
+      "Mazda CVTF 3320 (JWS 3320)",
+      "Nissan NS-1/-2/-3",
+      "MB 236.20",
+      "Mini Cooper EZL 799/EZL 799A/ZF CVT V1",
+      "Mitsubishi Dia Queen CVTF J1 (MZ313973)/CVTF J4 (MZ320185)/Diamond ATF SP III (MZ320200)",
+      "Subaru iCVT/iCVT FG/e-CVTF/Lineartronic CV-30/Chain CVT/CVT II/High Torque (HT) CVT Fluid",
+      "Suzuki CVTF 3320/CVT Fluid/Green 1/CVT Fluid Green 2",
+      "Toyota CVTF TC/"
+    ],
+    "variants": [
+      {
+        "artNo": "1438070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1438020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1438050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1438010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1438030",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "transmatic-atf-dcg",
+    "name": "Transmatic ATF DCG",
+    "category": "atf",
+    "viscosity": null,
+    "page": 27,
+    "tagline": null,
+    "description": "Transmatic ATF DCG is a fluid developed for modern direct shift transmissions (DSG), which is primarily used in VAG Group transmissions, with the exception of the VW DSG type dry clutches OAM, O2M, O2Q and O2S! In other 6-speed dual clutch transmissions, such as those in vehicles from Ford, Chrysler, Mitsubishi, Volvo or the 7-speed BMW Drivelogic transmission, it also ensures trouble-free operation of these transmissions.",
+    "approvals": [],
+    "specs": [
+      "BMW DCTF-1/DCTF-1+/DCTF-2/MTF LT-5",
+      "Borg Warner",
+      "Bugatti Veyron",
+      "Chrysler 68044345EA & GA",
+      "Ferrari TF DCT-F3",
+      "Fiat 9.55550HE2/MZ6",
+      "Ford WSS-M2C 936-A/M2C218-A1/M2C200-D2",
+      "Hyundai",
+      "Kia",
+      "MB 236.22/236.24/236.25/239.21",
+      "Daimler Truck DTFR 13C130 (MB 236.21)",
+      "Mitsubishi Diamond Queen SSTF-1",
+      "Nissan R35 SPECIAL",
+      "Porsche 000.043.20/000.043.207 .29/000.043.207.30/ZF FFL-3",
+      "PSA 9734 S2",
+      "Renault BOT450 EDC 6-Speed/R7D/ EDC/DC4/DW5/DW6",
+      "Volvo BOT341#1161838/1161839",
+      "VW G 052 182 A2/G 052 513/G 052 529/G 055 529/G 052 536/G 055 536/TL 52182"
+    ],
+    "variants": [
+      {
+        "artNo": "1437075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1437020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1437050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1437010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1437030",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-75w-fe",
+    "name": "Syntogear 75W FE",
+    "category": "gear",
+    "viscosity": null,
+    "page": 28,
+    "tagline": null,
+    "description": "Syntogear 75W FE is a synthetic manual gearbox oil that enables slip-free operation without loss of torque even with extreme mechanical and thermal loads due to a stable lubricating film. It guarantees minimal wear even with very long oil change intervals (observe the manufacturer's specifications).",
+    "approvals": [],
+    "specs": [
+      "API GL-4",
+      "AUDI G 055 532 A2",
+      "Honda MTF-3",
+      "MB 235.10",
+      "Mitsubishi MZ320065 Dia-Queen SSTF-I",
+      "Peugeot/Citroen 9734.S2",
+      "VW G 052 171 A2/G 052 178 A2/G 052 512 A2/G 055 726 A2"
+    ],
+    "variants": [
+      {
+        "artNo": "1120475",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1120450",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1120430",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120420",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120410",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-man-75w80",
+    "name": "Syntogear MAN 75W80",
+    "category": "gear",
+    "viscosity": "75W80",
+    "page": 30,
+    "tagline": null,
+    "description": "Syntogear MAN 75W80 was developed for use in heavily loaded manual and automatic transmissions in difficult conditions, especially ZF commercial vehicle transmissions with an intarder. Its usability in the latest gear types has been successfully proven by test bench and fleet tests. It can be recommended for very long oil change intervals (up to 500,000 km/3 years) in ZF gears where an API GL-4 oil is required and is compatible with carbon synchronisers.",
+    "approvals": [],
+    "specs": [
+      "API GL-4",
+      "DAF",
+      "EATON Transmission",
+      "Iveco 18-1807 MGS1",
+      "MAN 341 Typ Z4/E3/VR",
+      "MIL-L-2105",
+      "Renault",
+      "Volvo 97307/97305/97318",
+      "Voith Oil class C",
+      "ZF TE-ML 01L/02D/02L/07A/08/16K"
+    ],
+    "variants": [
+      {
+        "artNo": "1120775",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1120750",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1120730",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120720",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120710",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120700",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-s6-xl-75w85",
+    "name": "Syntogear S6 XL 75W85",
+    "category": "gear",
+    "viscosity": "75W85",
+    "page": 31,
+    "tagline": null,
+    "description": "Syntogear S6 XL 75W-85 is a high-performance axle gear oil for ZF axles, distributor and offset transmissions, gearboxes and final drives in buses and trucks. It is characterized by a very high wear protection under the toughest operating conditions over a very wide temperature range. A high gear efficiency, combined with a high degree of gearing and bearing protection, enable very long oil change intervals.",
+    "approvals": [],
+    "specs": [
+      "ZF TE-ML 12F/12L/12M",
+      "ZF TE-ML 02B/05A/16B/17H/19B/21A",
+      "ZF Low-Floor portal axles AV-Row, specifically AV 133 with efficiency package",
+      "ZF-Electric axles AVE 130 for buses",
+      "ZF-Axles A-Row, APL 9000 and APL 90 for trucks",
+      "ZF-Wheel heads RL-Row",
+      "EvoBus Blatt 26.000-03"
+    ],
+    "variants": [
+      {
+        "artNo": "1122030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1122020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1122010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-fdl-75w90",
+    "name": "Syntogear FDL 75W90",
+    "category": "gear",
+    "viscosity": "75W90",
+    "page": 31,
+    "tagline": null,
+    "description": "Syntogear FDL 75W90 is a fully synthetic heavy-duty gear oil with the latest additive technology for use in rear axles (including hypoid), final drives and selected manual transmissions. The gear oil is characterized by its excellent flowability and stability at high and very low temperatures and was specially designed for heavy-duty drive components in (mining) construction vehicles under difficult conditions. Due to its special formulation and the excellent properties, it enables the longest oil change intervals (however, the manufacturer's operating instructions must be observed).",
+    "approvals": [],
+    "specs": [
+      "API GL-4, API GL-5, API MT-1",
+      "SAE J 2360",
+      "Daimler Truck DTFR 12B140 (235.9/replaces 235.8)",
+      "Iveco 18-1805 RAS1",
+      "MAN 342 Type S-1/M3/341 Z2/E3/GA2",
+      "MIL PRF-2105E",
+      "Volvo 97312",
+      "Scania STO 2:0G/2:0A FS/2:0A/1:1G/1:0",
+      "ZF TE-ML 02B/05A/12L/12N/16F/17B/19C/21A"
+    ],
+    "variants": [
+      {
+        "artNo": "1117030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1117020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1117010",
+        "size": "208 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-tsl-75w90",
+    "name": "Syntogear TSL 75W90",
+    "category": "gear",
+    "viscosity": "75W90",
+    "page": 32,
+    "tagline": null,
+    "description": "Syntogear TSL 75W90 is a synthetic high performance gear oil equipped with the latest additive technology. It can be used according to the manufacturer's specification in the axle transmissions and manual gearboxes of cars, trucks, agricultural and work machinery. Especially for equalising gears with limited slip (LS) and in hypoid transmissions.",
+    "approvals": [],
+    "specs": [
+      "API GL-5 LS, API GL-4",
+      "MIL-L-2105 D",
+      "ZF TE-ML 05C/05D"
+    ],
+    "variants": [
+      {
+        "artNo": "1111775",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1111050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1111030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1111020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1111010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1111000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "emkogear-fuc-75w90",
+    "name": "Emkogear FUC 75W90",
+    "category": "gear",
+    "viscosity": "75W90",
+    "page": 32,
+    "tagline": null,
+    "description": "Emkogear FUC 75W90 is an ultra high pressure hypoid transmission oil based on high-quality synthetic base oils and a special additive with high pressure (EP) active substances and is therefore suitable for use in heavily loaded hypoid toothed gears, such as axle transmissions, manual gearboxes or auxiliary transmissions. Even at low temperatures, it ensures easy switching and has a noise-reducing effect in all temperature ranges.",
+    "approvals": [],
+    "specs": [
+      "API GL-4",
+      "Ford M2C-175",
+      "GM Opel B 040 104 3",
+      "PSA Standard B 71 2310",
+      "VW 501 50"
+    ],
+    "variants": [
+      {
+        "artNo": "1220075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1220050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1220030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1220020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1220010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1220000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-mb-75w90",
+    "name": "Syntogear MB 75W90",
+    "category": "gear",
+    "viscosity": "75W90",
+    "page": 32,
+    "tagline": null,
+    "description": "Syntogear MB 75W90 is a premium synthetic manual gearbox oil for commercial vehicles with the latest additive technology and was specially developed for use in the Mercedes Benz Actros range, amongst others. The optimum transmission efficiency saves fuel and is also designed for very long oil change intervals.",
+    "approvals": [],
+    "specs": [
+      "API GL-4",
+      "Daimler Truck DTFR 13B110 (MB 235.21/replaces 235.11)",
+      "MAN Type MB",
+      "ZF TE-ML 08"
+    ],
+    "variants": [
+      {
+        "artNo": "1120675",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1120650",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1120630",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120620",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120610",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120600",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-sl-75w90",
+    "name": "Syntogear SL 75W90",
+    "category": "gear",
+    "viscosity": "75W90",
+    "page": 33,
+    "tagline": null,
+    "description": "Syntogear SL 75W90 is a synthetic high performance axle transmission and manual gearbox oil with the latest additive technology to ensure trouble-free operation of the transmission components in commercial vehicles. It can be used in synchronised and non-synchronised manual gearboxes and in heavily loaded transfer gearboxes and auxiliary drives, where an API GL-5 or GL-4 oil is mandatory.",
+    "approvals": [],
+    "specs": [
+      "API GL-5, API GL-4+, API GL-4",
+      "BMW 83222339223 MTF-LT-4/83222365987/83229407768 /OSP/SAF-XO",
+      "BOT 328/130M/720",
+      "DAF LKW (extended intervals)",
+      "Daimler Truck DTFR 12B140 (MB 235.9 replaces MB 235.8)",
+      "Daimler Truck DTFR 13B110 (MB 235.21 replaces MB 235.11)",
+      "Ford WSD-M2C200-C/1045737/5021033",
+      "MIL-L-2105 D",
+      "Ford Getriebe IB5,B5,MTX75,GM5,MT285/6,MMT6/6,MT75,R15M-D,R15MXD,MT82",
+      "IVECO",
+      "Land Rover TYK500010",
+      "MAN 342 Typ S1",
+      "MB 235.72",
+      "Renault LKW",
+      "Porsche 000.043.305.04/958.341.536.00 /Torsen 2010-2018, PL72T)",
+      "Scania STO 1:0",
+      "Volvo 97319/97315/97312",
+      "VW G052 911 A2/G052 539 A2/G052 145 A2",
+      "ZF TE-ML 12B/16F/17B"
+    ],
+    "variants": [
+      {
+        "artNo": "1120875",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1120820",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120850",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1120810",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120830",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1120800",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-fds-75w140",
+    "name": "Syntogear FDS 75W140",
+    "category": "gear",
+    "viscosity": "75W140",
+    "page": 33,
+    "tagline": null,
+    "description": "Syntogear FDS 75W140 is a superior transmission fluid designed for heavy duty driveline components requiring special low temperature fluidity. The product offers best-in-class protection against extreme pressure and wear due to exceptional stability in high as well as low temperatures. This results in optimized lubrication of hypoid and non-hypoid axles.",
+    "approvals": [],
+    "specs": [
+      "API GL-4, API GL-5",
+      "Daimler Truck DTFR 12B140 (MB 235.9/replaces MB 235.8)",
+      "Mack GO-J",
+      "MIL PRF-2105E",
+      "MAN 3343 Type S/341 E3",
+      "Scania STO 1:0",
+      "Volvo 97312",
+      "ZF TE-ML 02B/05B/12B/16F"
+    ],
+    "variants": [
+      {
+        "artNo": "1115030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1115020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1115010",
+        "size": "208 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "syntogear-ls-75w140",
+    "name": "Syntogear LS 75W140",
+    "category": "gear",
+    "viscosity": "75W140",
+    "page": 33,
+    "tagline": null,
+    "description": "Syntogear LS 75W140 is a multipurpose gear oil developed on the basis of highquality base oils and with the latest additive technology plus a special inhibitor for limited slip applications. It can be used according to the manufacturer's specification in the manual gearboxes and axle transmissions of cars, trucks, agricultural and work machinery. Especially also for equalising gears with limited slip (LS) and in self-blocking, hypoid toothed gears.",
+    "approvals": [],
+    "specs": [
+      "API GL-5 LS",
+      "MIL-L-2105 D",
+      "ZF TE-ML 05C/07A/08/12D/16G/21C"
+    ],
+    "variants": [
+      {
+        "artNo": "1121075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1121050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1121030",
+        "size": "20 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multigear-mdl-80w90",
+    "name": "Multigear MDL 80W90",
+    "category": "gear",
+    "viscosity": "80W90",
+    "page": 34,
+    "tagline": null,
+    "description": "Multigear MDL 80W90 is ideally suited for use in the entire powertrain of modern vehicles. It can be used in non-synchronised manual gearboxes through to the hypoid toothed axle transmission of the manufacturers MAN, DAF, IVECO and Renault Trucks corresponding to the manufacturer's specification.",
+    "approvals": [],
+    "specs": [
+      "API GL-4, GL-5, MT-1",
+      "Arvin Meritor 076-D",
+      "DAF",
+      "IVECO",
+      "Daimler Truck DTFR 12B100 (MB 235.0)",
+      "MAN 342 Typ M2",
+      "MAN 341 Typ E2/Z2",
+      "MIL-PRF-2105E",
+      "SAE J2360",
+      "Scania STO 1:0",
+      "ZF TE-ML 02B/05A/07A/08/12L/12M/16B/16C/17B/ 17H/19B/19C/21A/21B"
+    ],
+    "variants": [
+      {
+        "artNo": "1321000",
+        "size": "Tank",
+        "pu": 1
+      },
+      {
+        "artNo": "1321030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1321020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1321010",
+        "size": "205 L",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "hypoid-sae-85w90",
+    "name": "Hypoid SAE 85W90",
+    "category": "gear",
+    "viscosity": "85W90",
+    "page": 35,
+    "tagline": null,
+    "description": "Hypoid SAE 85W90 is a high performance gear oil for heavily loaded axle transmissions in commercial vehicles and work machinery. It offers the fastest possible oil penetration even at very low outside temperatures and therefore excellent transmission efficiencies and consequently the lowest power losses.",
+    "approvals": [],
+    "specs": [
+      "API GL-5",
+      "Daimler Truck DTFR 12B100 (MB 235.0)",
+      "MAN M 342 Typ M1",
+      "MIL-L-2105D",
+      "Volvo 97310",
+      "ZF TE-ML 16C/17B/19B/21A"
+    ],
+    "variants": [
+      {
+        "artNo": "1355070",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1355050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1355030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1355020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1355010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1355000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  },
+  {
+    "slug": "multigear-svg-85w140",
+    "name": "Multigear SVG 85W140",
+    "category": "gear",
+    "viscosity": "85W140",
+    "page": 35,
+    "tagline": null,
+    "description": "Multigear SVG 85W140 is a special high pressure gear oil and is mainly used in heavily loaded hypoid transmissions in vehicles and work machinery under extreme conditions due to its EP additives. Thanks to its excellent shear stability, it also offers excellent wear protection and optimum efficiency over the length of the change interval, even under the heaviest load on the tooth flanks in differential gears, equalising gears, intermediate gears and auxiliary transmissions.",
+    "approvals": [],
+    "specs": [
+      "API GL-5",
+      "DAF",
+      "Ford M2C-9002A",
+      "GM",
+      "Mack GO-CS 3000B/GO-G",
+      "MAN 342 Typ M1",
+      "MIL-L-2105 D",
+      "Scania STO 1:0",
+      "Volvo 97310",
+      "ZF TE-ML 05A/12E/16D/21A"
+    ],
+    "variants": [
+      {
+        "artNo": "1365075",
+        "size": "1 L",
+        "pu": 12
+      },
+      {
+        "artNo": "1365050",
+        "size": "5 L",
+        "pu": 4
+      },
+      {
+        "artNo": "1365030",
+        "size": "20 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1365020",
+        "size": "60 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1365010",
+        "size": "205 L",
+        "pu": 1
+      },
+      {
+        "artNo": "1365000",
+        "size": "Tank",
+        "pu": 1
+      }
+    ]
+  }
+]
