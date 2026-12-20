@@ -2,21 +2,27 @@
 
 Ét Railway-projekt med tre services:
 
-| Service   | Hvad                         | Config                    |
-|-----------|------------------------------|---------------------------|
-| Postgres  | Database                     | Railways Postgres-skabelon |
-| web       | Next.js-sitet                | `railway.json`            |
-| importer  | Ugentlig DMR-import (cron)   | `railway.importer.json`   |
+Projekt: **emka-danmark** (workspace "Cimraan Farah's Projects"), miljø `production`.
+Sitet: https://web-production-db9f740e.up.railway.app (indtil eget domæne er sat op).
+
+| Service   | Hvad                       | Indstillinger (sat direkte på servicen i Railway)                         |
+|-----------|----------------------------|----------------------------------------------------------------------------|
+| Postgres  | Database                   | Railways Postgres-skabelon                                                 |
+| web       | Next.js-sitet              | build `pnpm build`, start `pnpm start`, health `/api/health`, restart ON_FAILURE |
+| importer  | Ugentlig DMR-import (cron) | build `echo importjob`, start `node scripts/dmr-import.ts`, cron `0 3 * * 1`, restart NEVER |
+
+Begge services deployer fra GitHub `cimr205/barzanges-nye-hjemmeside`, branch `feature/rebuild`.
+Railway har udfaset `railway.json` (Config as Code), derfor ligger indstillingerne på servicerne.
 
 ## Opsætning (første gang)
 1. Opret projekt, tilføj **Postgres**.
-2. Tilføj service **web** fra GitHub-repoet. Config-fil: `railway.json`.
+2. Tilføj service **web** fra GitHub-repoet med indstillingerne i tabellen.
    Miljøvariabler (se `.env.example`):
    - `DATABASE_URL=${{Postgres.DATABASE_URL}}`
    - `ADMIN_PASSWORD` (lang, tilfældig), `SITE_URL` (sitets offentlige adresse)
    - `NEXT_PUBLIC_COMPANY_*` (firmaoplysninger – vises i footeren; bages ind ved build)
    - Valgfrit e-mail: `RESEND_API_KEY`, `MAIL_FROM`, `NOTIFY_EMAIL`
-3. Tilføj service **importer** fra samme repo. Config-fil: `railway.importer.json`.
+3. Tilføj service **importer** fra samme repo med indstillingerne i tabellen.
    Miljøvariabel: `DATABASE_URL=${{Postgres.DATABASE_URL}}`.
    Kører mandag kl. 03:00 UTC (filen udgives lørdag aften). Kør den manuelt første gang.
 4. Tjek: `/api/health` svarer `{"ok":true}`, og `/admin` viser antal køretøjer.

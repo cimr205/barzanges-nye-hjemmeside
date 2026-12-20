@@ -29,4 +29,5 @@ Læs også AGENTS.md (Next.js 16.5: læs docs i node_modules/next/dist/docs før
 - Cache Components: alt der læser searchParams/params/cookies skal ligge i <Suspense>.
 - PGlite/postgres skal være i serverExternalPackages (ellers fejler server actions).
 - jsonb-parametre: brug `$n::text::jsonb` (postgres.js dobbelt-koder ellers).
+- Railway: railway.json er udfaset; service-indstillinger ligger på servicerne (docs/DRIFT.md).
 - Drift: docs/DRIFT.md. Status: docs/STATUS.md.
